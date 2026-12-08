@@ -1,0 +1,3 @@
+include LICENSE CHANGELOG.md README_ZH.md Launch-TableDiff.*
+include docs/studio.png benchmarks/compare_large.py
+recursive-include tests *.py *.ps1 *.mjs
